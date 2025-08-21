@@ -463,7 +463,9 @@ var LEVELS = [
 			var arrows = trackKeys(arrowCodes);
 			
 			function runLevel(level, Display, andThen) {
-				var display = new Display(document.body, level);
+				// var display = new Display(document.body, level);
+				var gameBox = document.getElementById('game-box');
+        var display = new Display(gameBox, level);
 				runAnimation(function (step) {
 					level.animate(step, arrows);
 					display.drawFrame(step);
