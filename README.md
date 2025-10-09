@@ -1,3 +1,9 @@
+- 原项目地址
+  - GitHub仓库 https://github.com/wanghao221/moyu
+- 我汉化和构建docker镜像的仓库
+  - GitHub仓库 https://github.com/Firfr/js_cgyx_1
+  - Gitee仓库 https://gitee.com/firfe/js_cgyx_1
+
 ## 玩法
 
 只能用电脑打开，左右控制方向，上起跳。吃完所有金币进入下一关(共4关)
@@ -18,8 +24,7 @@
 
 当前制作镜像版本(或截止更新日期)：2025年08月21日
 
-首先感谢原作者的开源。[原项目地址](https://github.com/wanghao221/moyu)  
-原项目没有docker镜像，我制作了docker镜像
+原项目没有docker镜像，我制作了docker镜像。
 
 欢迎关注我B站账号 [秦曱凧](https://space.bilibili.com/17547201)
 
@@ -37,9 +42,24 @@
 
 容器内部端口`5136`，可通过设置参数来指定监听端口。
 
-```bash
-docker pull swr.cn-north-4.myhuaweicloud.com/firfe/js_cgyx_1:2025.08.21
-```
+- 国内仓库
+  - AMD64镜像
+    ```bash
+    swr.cn-north-4.myhuaweicloud.com/firfe/js_cgyx_1:2025.08.21
+    ```
+  - ARM64镜像
+    ```bash
+    swr.cn-north-4.myhuaweicloud.com/firfe/js_cgyx_1:2025.08.21-arm64
+    ```
+- DockerHub仓库
+  - AMD64镜像
+    ```bash
+    firfe/js_cgyx_1:2025.08.21
+    ```
+  - ARM64镜像
+    ```bash
+    firfe/js_cgyx_1:2025.08.21-arm64
+    ```
 
 ### docker run 命令部署
 
